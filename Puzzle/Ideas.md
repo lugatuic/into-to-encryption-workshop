@@ -1,0 +1,1 @@
+Here be the ideas and solution steps for the puzzles and solutions to them.
